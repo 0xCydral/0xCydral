@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400" role="img" aria-labelledby="pb-title pb-desc">
   <title id="pb-title">Adrian Castellar, 0xCydral</title>
-  <desc id="pb-desc">Cloud engineer who tests AI tools in public. A terminal listing of six projects: xq, spacemap, namecheck, web-extract, toolbook and skillsonar.</desc>
+  <desc id="pb-desc">Platform and AI infrastructure engineer. A terminal listing of six projects: xq, spacemap, namecheck, web-extract, toolbook and skillsonar.</desc>
   <!-- source: own palette; ink panel with one magenta accent, distinct from every repo banner -->
   <rect x="0" y="0" width="1600" height="400" rx="24" fill="#12141a"/>
   <rect x="0.5" y="0.5" width="1599" height="399" rx="24" fill="none" stroke="#2a2e38"/>
@@ -10,8 +10,8 @@
   </g>
   <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
     <text x="78" y="206" font-size="76" font-weight="700" fill="#f2f0f5">Adrian Castellar</text>
-    <text x="80" y="266" font-size="30" fill="#a3a7b3">Cloud engineer. I test AI tools in public</text>
-    <text x="80" y="306" font-size="30" fill="#a3a7b3">and build the ones I keep using.</text>
+    <text x="80" y="266" font-size="30" fill="#a3a7b3">Platform and AI infrastructure engineer.</text>
+    <text x="80" y="306" font-size="30" fill="#a3a7b3">Kubernetes, LLM serving, Rust and Python.</text>
   </g>
 
   <line x1="800" y1="64" x2="800" y2="336" stroke="#2a2e38" stroke-width="2"/>

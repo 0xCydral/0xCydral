@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Adrian Castellar, 0xCydral. Cloud engineer who tests AI tools in public, with a terminal listing of six projects." width="100%">
+<img src="assets/banner.svg" alt="Adrian Castellar, 0xCydral. Platform and AI infrastructure engineer, with a terminal listing of six projects." width="100%">
 
 [![X](https://img.shields.io/badge/X-@Cydr4l-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Cydr4l)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-adriancastellar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adriancastellar)
@@ -10,9 +10,17 @@
 
 ## About
 
-I'm a cloud engineer. I test new AI tools and models and post what works, what breaks and what it costs on [X](https://x.com/Cydr4l).
+I've spent six years running production platforms on Azure, as a DevOps and platform engineer. Today I build and run a self-hosted LLM platform on Kubernetes, and I write my own tools in Rust and Python.
 
-The projects below came out of that testing. xq, spacemap, namecheck, web-extract and toolbook each ship a recorded demo of the real tool, a test suite and CI.
+I also test new AI tools and models in public and post what works, what breaks and what it costs on [X](https://x.com/Cydr4l). The projects below came out of that testing. xq, spacemap, namecheck, web-extract and toolbook each ship a recorded demo of the real tool, a test suite and CI.
+
+## What I do
+
+- **AI infrastructure.** I serve models with vLLM and KServe, slice A100 GPUs with MIG so several models share a card safely, and run evals as Kubernetes Jobs. I also build sandboxed code execution with gVisor and deny-all egress.
+- **Platform and cloud.** I design Azure networks, AKS clusters and Terraform modules that build dev, QA and production the same way. Releases ship through gated pipelines with approvals and rollback.
+- **Observability.** I write Prometheus, Grafana and DCGM dashboards as code, and trace LLM calls with Langfuse and OpenTelemetry. On one platform this work cut active alerts from 18 to 3.
+- **Security.** Releases pass SAST, dependency, image and IaC scanning. I also handle RBAC, Pod Security, secret handling, and compliance runs that delete old card data.
+- **Software.** I build desktop and Android apps in Rust, with Tauri, GPUI, axum and UniFFI, plus agent tooling: multi-model routing, shared agent memory and MCP servers.
 
 ## Projects
 
@@ -59,9 +67,11 @@ The projects below came out of that testing. xq, spacemap, namecheck, web-extrac
 
 ## Stack
 
-- **Cloud:** Azure, Kubernetes, Terraform/CDKTF, ArgoCD, GitHub Actions
-- **Languages:** Python, TypeScript, Go, Rust
-- **Tools:** I build with Claude Code and OpenCode
+- **Cloud and IaC:** Azure (AKS, networking, Entra ID, GPU VMs), Terraform, OpenTofu, Helm
+- **Delivery:** Azure DevOps, GitHub Actions, ArgoCD, Istio, Velero
+- **AI serving:** vLLM, KServe, NVIDIA MIG, Ollama, Langfuse
+- **Monitoring:** Prometheus, Grafana, DCGM, Datadog, OpenTelemetry
+- **Languages:** Rust, Python, TypeScript, Go, Kotlin, C++
 
 ## Contact
 
