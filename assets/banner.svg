@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400" role="img" aria-labelledby="pb-title pb-desc">
   <title id="pb-title">Adrian Castellar, 0xCydral</title>
-  <desc id="pb-desc">Platform and AI infrastructure engineer. A terminal listing of six projects: xq, spacemap, namecheck, web-extract, toolbook and skillsonar.</desc>
+  <desc id="pb-desc">Platform and AI infrastructure engineer. A terminal listing of six projects: afterhear, xq, spacemap, namecheck, web-extract and toolbook.</desc>
   <!-- source: own palette; ink panel with one magenta accent, distinct from every repo banner -->
   <rect x="0" y="0" width="1600" height="400" rx="24" fill="#12141a"/>
   <rect x="0.5" y="0.5" width="1599" height="399" rx="24" fill="none" stroke="#2a2e38"/>
@@ -19,28 +19,28 @@
   <g font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="24">
     <text x="850" y="104"><tspan fill="#e0457b">$</tspan><tspan fill="#f2f0f5"> ls ~/projects</tspan></text>
     <g fill="#f2f0f5">
-      <text x="850" y="154">xq</text>
-      <text x="850" y="194">spacemap</text>
-      <text x="850" y="234">namecheck</text>
-      <text x="850" y="274">web-extract</text>
-      <text x="850" y="314">toolbook</text>
-      <text x="850" y="354">skillsonar</text>
+      <text x="850" y="154">afterhear</text>
+      <text x="850" y="194">xq</text>
+      <text x="850" y="234">spacemap</text>
+      <text x="850" y="274">namecheck</text>
+      <text x="850" y="314">web-extract</text>
+      <text x="850" y="354">toolbook</text>
     </g>
     <g fill="#e0457b">
       <text x="1080" y="154">Py</text>
-      <text x="1080" y="194">Rust</text>
-      <text x="1080" y="234">Py</text>
+      <text x="1080" y="194">Py</text>
+      <text x="1080" y="234">Rust</text>
       <text x="1080" y="274">Py</text>
-      <text x="1080" y="314">Rust</text>
-      <text x="1080" y="354">Py</text>
+      <text x="1080" y="314">Py</text>
+      <text x="1080" y="354">Rust</text>
     </g>
     <g fill="#8d92a0">
-      <text x="1160" y="154">X for people and agents</text>
-      <text x="1160" y="194">disk usage, mapped</text>
-      <text x="1160" y="234">brand names, checked</text>
-      <text x="1160" y="274">quotes, verified</text>
-      <text x="1160" y="314">tool versions, tracked</text>
-      <text x="1160" y="354">agent skills, found</text>
+      <text x="1160" y="154">meetings, heard again</text>
+      <text x="1160" y="194">X for people and agents</text>
+      <text x="1160" y="234">disk usage, mapped</text>
+      <text x="1160" y="274">brand names, checked</text>
+      <text x="1160" y="314">quotes, verified</text>
+      <text x="1160" y="354">tool versions, tracked</text>
     </g>
   </g>
 </svg>
